@@ -1,0 +1,13 @@
+class Pessoa: 
+    def dormir(self, hour): 
+        return hour
+
+    def caminhar(self, local):
+        return local
+
+
+pessoa = Pessoa()
+horaDormir = pessoa.dormir(21)
+local = pessoa.caminhar("park")
+print(horaDormir)
+print(local)
